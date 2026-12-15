@@ -1,6 +1,7 @@
 {
     "surum": "1.1",
-    "indirme_url": "https://www.fatihsenturk.net/mts/MTS_PRO.exe",
-    "notlar": "• Cari hesap gider katılım payı raporu eklendi.\n• Sıfırdan kurulumlarda otomatik Excel veritabanı oluşturma eklendi.\n• Otomatik güncelleme sistemi aktif edildi.",
+    "indirme_url": "https://github.com/fatihsenturksmmm/mts-guncelleme-main-/releases/latest/download/MukellefTakipPro.exe",
+    "sha256": "22c8c104963c35133da779d4434304308c5772cb31281c67c0250d4073e9fb02",
+    "notlar": "• Cari hesap gider katılım payı raporu eklendi.\n• Otomatik Excel veritabanı oluşturma eklendi.\n• Otomatik güncelleme sistemi aktif edildi.",
     "zorunlu": false
 }
