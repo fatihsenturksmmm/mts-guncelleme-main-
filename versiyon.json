@@ -1,7 +1,7 @@
 {
     "surum": "1.1",
     "indirme_url": "https://github.com/fatihsenturksmmm/mts-guncelleme-main-/releases/download/v1.1/MukellefTakipPro.exe",
-    "sha256": "22c8c104963c35133da779d4434304308c5772cb31281c67c0250d4073e9fb02",
+    "sha256": "sha256:23ae82a1644eeef1d07d561e681f33cc6d628a64dec15b76191b978a98e5c2f4",
     "notlar": "• Cari hesap gider katılım payı raporu eklendi.\n• Otomatik güncelleme aktif edildi.",
     "zorunlu": false
 }
